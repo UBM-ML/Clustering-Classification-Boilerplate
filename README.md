@@ -63,22 +63,8 @@ Anda akan menerapkan **klastering** dan **klasifikasi** pada dataset realistis (
 
 ## FAQ Singkat
 
-**Q: Berapa anggota per kelompok?** 3–4 orang.
-
 **Q: Boleh pakai library di luar yang ada di `requirements.txt`?** Boleh, tetapi tambahkan ke `requirements.txt` Anda dan beri komentar singkat alasannya di sel Setup.
 
 **Q: Notebook saya error di sel load dataset.** Lihat [`data/README.md`](data/README.md) — biasanya cukup upload CSV manual ke Colab.
 
-**Q: Apa yang dinilai dari Colab vs GitHub?** Yang dinilai adalah **commit terakhir di repo GitHub Classroom** sebelum deadline. Notebook Colab cukup di-save ke GitHub.
-
----
-
-## Untuk Dosen / Asisten
-
-Template ini cocok untuk **3 sesi praktikum (90 menit/sesi)**:
-
-- **Sesi 1**: Setup + EDA + Preprocessing + Part A.1–A.3 (KMeans + pemilihan K).
-- **Sesi 2**: Part A.4–A.6 (alternatif algoritma + persona + PCA) + Part B (klasifikasi).
-- **Sesi 3**: Part C (integrasi + refleksi anti-leakage) + presentasi singkat per kelompok.
-
-Distribusikan via [GitHub Classroom](https://classroom.github.com/) sebagai **template repository**, set sebagai *individual assignment* tetapi izinkan team formation, atau gunakan *group assignment*.
+**Q: Apa yang dinilai dari Colab vs GitHub?** Yang dinilai adalah **commit terakhir di repo GitHub Classroom**. Notebook Colab cukup di-save ke GitHub.
