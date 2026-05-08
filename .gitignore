@@ -216,3 +216,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# === Project-specific: dataset files ===
+# Mahasiswa TIDAK boleh commit CSV dataset ke repo.
+# Lihat data/README.md untuk cara memuat dataset.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+data/*.zip
+
+# Figure outputs (boleh dihapus jika ingin commit grafik laporan)
+reports/figures/*.png
+reports/figures/*.jpg
+!reports/figures/.gitkeep
